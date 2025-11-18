@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eventos Panamá - Venta de Boletos</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Venta de Boletos - Eventos Panamá</h1>
+        <p>Concierto en el Estadio Roberto Durán</p>
+    </header>
+
+    <main class="container">
+
+        <!-- Formulario de Venta -->
+        <section class="card">
+            <h2>Registrar Venta</h2>
+
+            <label for="cliente">Nombre del Cliente:</label>
+            <input type="text" id="cliente" placeholder="Escriba el nombre">
+
+            <label for="categoria">Categoría de Boleto:</label>
+            <select id="categoria">
+                <option value="">Seleccione...</option>
+                <option value="VIP">VIP - $50</option>
+                <option value="Butaca">Butaca - $30</option>
+                <option value="General">General - $15</option>
+            </select>
+
+            <label for="cantidad">Cantidad de boletos:</label>
+            <input type="number" id="cantidad" min="1" placeholder="Ej: 2">
+
+            <button id="btnRegistrar">Registrar Venta</button>
+
+            <p id="mensaje" class="mensaje"></p>
+        </section>
+
+        <!-- Resumen -->
+        <section class="card">
+            <h2>Resumen de Ventas</h2>
+
+            <div class="resumen">
+                <p><strong>VIP:</strong> <span id="vipCantidad">0</span> boletos — $<span id="vipTotal">0.00</span></p>
+                <p><strong>Butaca:</strong> <span id="butCantidad">0</span> boletos — $<span id="butTotal">0.00</span></p>
+                <p><strong>General:</strong> <span id="genCantidad">0</span> boletos — $<span id="genTotal">0.00</span></p>
+            </div>
+
+            <h3>Total General</h3>
+            <p class="totalFinal">$<span id="totalGeneral">0.00</span></p>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p> Parcial #3 — HTML, CSS y JavaScript</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
